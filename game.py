@@ -31,9 +31,10 @@ while game_running:
                 print("Your on a game show and given the choice of 3 doors, behind one is a car and the other 2 a goat.")
                 print("your pick number 1 and the host reveals that behind door 3 is a goat and asks if you wan't to switch your choice")
                 print("Does switching give u a higher chance of getting the car?")
-        answer = input("Y or N: ") or ("Y").lower()
+        answer = input("Y or N: ").lower()
         if answer == "Y".lower():
             print("Right choice youngling, you live this time.")
+            game_running = False
         elif answer == "N".lower():
             print("Wrong choice you will now fall to your demise!")
             print("1")
